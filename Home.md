@@ -2,7 +2,11 @@ Welcome to the NICERsoft wiki! This space is for documentation of the codes incl
 
 # Installation and Dependencies
 
-Generally, there is nothing to install. If NICERsoft is installed in `<dir>/NICERsoft`, then you just need to have the `<dir>/NICERsoft/scripts` directory in your path and the `<dir>/NICERsoft` directory in your PYTHONPATH.
+NICERsoft is now installable via pip, e.g. `pip install -e .` 
+This should get you all dependencies and put the runnable scripts in your path.
+
+If you prefer, you may use the legacy method with no installation:
+If NICERsoft is installed in `<dir>/NICERsoft`, then you just need to have the `<dir>/NICERsoft/scripts` directory in your path and the `<dir>/NICERsoft` directory in your PYTHONPATH.
 
 **psrpipe.py** (and some of the other scripts) use the **cartopy** library to draw maps. This can be difficult to install. See here: https://scitools.org.uk/cartopy/docs/latest/installing.html#installing
 
